@@ -4,17 +4,17 @@
     "url": "https://music.baremetalcloud.org",
     "icon": "https://icons.duckduckgo.com/ip3/music.baremetalcloud.org.ico",
     "slug": "navidrome",
-    "status": "up",
+    "status": "down",
     "uptime": "95.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "92.29%",
     "uptimeYear": "95.97%",
-    "time": 1828,
-    "timeDay": 3034,
-    "timeWeek": 2404,
-    "timeMonth": 1786,
-    "timeYear": 1828,
+    "time": 1834,
+    "timeDay": 3275,
+    "timeWeek": 2543,
+    "timeMonth": 1839,
+    "timeYear": 1834,
     "dailyMinutesDown": {
       "2026-04-30": 106,
       "2026-05-11": 208,
@@ -45,7 +45,8 @@
       "2026-12-06": 1440,
       "2026-12-05": 188,
       "2026-12-23": 310,
-      "2026-12-22": 178
+      "2026-12-22": 178,
+      "2027-01-01": 1
     }
   },
   {
@@ -80,7 +81,7 @@
     "time": 1346,
     "timeDay": 1330,
     "timeWeek": 1282,
-    "timeMonth": 1267,
+    "timeMonth": 1272,
     "timeYear": 1346,
     "dailyMinutesDown": {
       "2026-12-23": 69,
@@ -92,17 +93,17 @@
     "url": "https://photos.baremetalcloud.org",
     "icon": "https://icons.duckduckgo.com/ip3/photos.baremetalcloud.org.ico",
     "slug": "immich",
-    "status": "up",
+    "status": "down",
     "uptime": "96.13%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "91.17%",
     "uptimeYear": "96.13%",
-    "time": 1316,
-    "timeDay": 1353,
-    "timeWeek": 1203,
-    "timeMonth": 1175,
-    "timeYear": 1316,
+    "time": 1323,
+    "timeDay": 2431,
+    "timeWeek": 1491,
+    "timeMonth": 1244,
+    "timeYear": 1323,
     "dailyMinutesDown": {
       "2026-04-30": 106,
       "2026-05-11": 207,
@@ -132,7 +133,8 @@
       "2026-12-06": 1440,
       "2026-12-05": 680,
       "2026-12-23": 310,
-      "2026-12-22": 177
+      "2026-12-22": 177,
+      "2027-01-01": 1
     }
   },
   {
@@ -149,7 +151,7 @@
     "time": 465,
     "timeDay": 396,
     "timeWeek": 438,
-    "timeMonth": 523,
+    "timeMonth": 525,
     "timeYear": 465,
     "dailyMinutesDown": {
       "2026-12-23": 119
@@ -169,7 +171,7 @@
     "time": 468,
     "timeDay": 493,
     "timeWeek": 451,
-    "timeMonth": 444,
+    "timeMonth": 448,
     "timeYear": 468,
     "dailyMinutesDown": {
       "2026-07-21": 642
@@ -189,7 +191,7 @@
     "time": 1389,
     "timeDay": 1455,
     "timeWeek": 1394,
-    "timeMonth": 1387,
+    "timeMonth": 1397,
     "timeYear": 1389,
     "dailyMinutesDown": {
       "2026-12-23": 1320,
@@ -203,15 +205,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/registry.baremetalcloud.org.ico",
     "slug": "zot-registry",
     "status": "up",
-    "uptime": "73.68%",
+    "uptime": "73.72%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "76.99%",
-    "uptimeYear": "73.68%",
+    "uptimeMonth": "78.14%",
+    "uptimeYear": "73.72%",
     "time": 1136,
     "timeDay": 419,
     "timeWeek": 435,
-    "timeMonth": 921,
+    "timeMonth": 924,
     "timeYear": 1136,
     "dailyMinutesDown": {
       "2026-04-30": 106,
@@ -302,17 +304,17 @@
     "url": "https://woodpecker.baremetalcloud.org",
     "icon": "https://icons.duckduckgo.com/ip3/woodpecker.baremetalcloud.org.ico",
     "slug": "woodpecker-ci",
-    "status": "up",
-    "uptime": "93.60%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "93.61%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.62%",
-    "uptimeYear": "93.60%",
-    "time": 1235,
-    "timeDay": 1072,
-    "timeWeek": 1003,
-    "timeMonth": 1051,
-    "timeYear": 1235,
+    "uptimeYear": "93.61%",
+    "time": 1243,
+    "timeDay": 2289,
+    "timeWeek": 1316,
+    "timeMonth": 1129,
+    "timeYear": 1243,
     "dailyMinutesDown": {
       "2026-04-30": 106,
       "2026-05-11": 207,
@@ -344,7 +346,8 @@
       "2026-11-09": 1440,
       "2026-11-08": 605,
       "2026-12-23": 429,
-      "2026-12-22": 176
+      "2026-12-22": 176,
+      "2027-01-01": 0
     }
   }
 ]
