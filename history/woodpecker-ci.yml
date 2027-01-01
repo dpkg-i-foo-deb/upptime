@@ -1,7 +1,7 @@
 url: https://woodpecker.baremetalcloud.org
-status: up
-code: 200
-responseTime: 1072
-lastUpdated: 2027-01-01T03:33:06.529Z
+status: down
+code: 502
+responseTime: 3506
+lastUpdated: 2027-01-01T13:34:02.152Z
 startTime: 2026-04-27T02:15:26.133Z
 generator: Upptime <https://github.com/upptime/upptime>
